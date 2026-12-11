@@ -15,7 +15,7 @@ life across restarts.
 
 ```
 pip install -r requirements.txt
-python lilbuddy.py
+python lilbuddy.py --user (Your name) 
 ```
 
 The page opens at http://127.0.0.1:7860. The first run downloads Qwen3-1.7B (about 3.4 GB) and LilBuddy's pack
