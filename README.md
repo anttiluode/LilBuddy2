@@ -1,5 +1,7 @@
 # LilBuddy2
 
+Edit: https://github.com/anttiluode/LilBuddy3 alrady exists also. It has fatigue and gating. 
+
 ![pic](lil.png)
 
 A small AI that keeps thinking between messages, and that you can watch think. This is the easy-to-run version of
